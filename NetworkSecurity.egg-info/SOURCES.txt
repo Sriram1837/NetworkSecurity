@@ -11,5 +11,7 @@ networksecurity/components/__init__.py
 networksecurity/constant/__init__.py
 networksecurity/entity/__init__.py
 networksecurity/execption/__init__.py
+networksecurity/execption/execption.py
 networksecurity/logging/__init__.py
+networksecurity/logging/logger.py
 networksecurity/pipelines/__init__.py
